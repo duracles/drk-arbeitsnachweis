@@ -12,4 +12,10 @@ Für die Installation brauchst du PHP ab 8.2, eine leere MySQL- oder MariaDB-Dat
 
 ## Veröffentlichung
 
-Das Repository enthält eine Beispielkonfiguration. Produktive Konfigurationen, Datenbankexporte und personenbezogene Daten gehören nicht in die Versionsverwaltung. Vor einer öffentlichen Veröffentlichung bitte eine passende Lizenz festlegen und die Freigabe für DRK-Name und -Kennzeichen klären.
+Das Repository enthält eine Beispielkonfiguration. Produktive Konfigurationen, Datenbankexporte und personenbezogene Daten gehören nicht in die Versionsverwaltung.
+
+## Lizenz und Kennzeichen
+
+Der Quellcode steht unter der [MIT-Lizenz](LICENSE).
+
+Der DRK-Name, das DRK-Logo und die Rotkreuz-Kennzeichen, einschließlich der entsprechenden Darstellungen in der Oberfläche und den App-Symbolen, sind von der MIT-Lizenz ausgenommen. Für ihre Nutzung sind die jeweils erforderlichen Rechte oder Freigaben separat zu klären.
