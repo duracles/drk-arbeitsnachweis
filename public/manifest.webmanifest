@@ -1,0 +1,17 @@
+{
+  "id": "./",
+  "name": "DRK Arbeitsnachweis",
+  "short_name": "Arbeitsnachweis",
+  "description": "Mobiler digitaler Wochen- und Arbeitsnachweis",
+  "lang": "de-DE",
+  "start_url": "./?r=dashboard",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#ffffff",
+  "theme_color": "#e60005",
+  "icons": [
+    {"src":"icons/icon-192.svg","sizes":"192x192","type":"image/svg+xml","purpose":"any maskable"},
+    {"src":"icons/icon-512.svg","sizes":"512x512","type":"image/svg+xml","purpose":"any maskable"}
+  ]
+}

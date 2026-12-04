@@ -1,0 +1,11 @@
+/config/config.php
+/config/config.php.tmp-*
+/config/.install.lock
+/storage/
+/.env
+/.env.*
+*.log
+*.zip
+*.sql
+!/database.sql
+!/migrations/*.sql
